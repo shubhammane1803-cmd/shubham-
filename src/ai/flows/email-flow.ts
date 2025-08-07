@@ -9,7 +9,7 @@
 import {ai} from '@/ai/genkit';
 import {z} from 'zod';
 
-const NewUserInputSchema = z.object({
+export const NewUserInputSchema = z.object({
   name: z.string().describe('The name of the new user.'),
   email: z.string().describe('The email of the new user.'),
 });
@@ -39,8 +39,12 @@ const notifyNewUserFlow = ai.defineFlow(
     
     // Placeholder for actual email sending logic.
     // In a real application, you would integrate an email service here.
-    await emailPrompt(input);
+    const llmResponse = await emailPrompt(input);
+    const emailContent = llmResponse.output;
 
+
+    console.log("Email content that would be sent (simulation):");
+    console.log(emailContent);
     console.log("Email notification flow completed (simulation).");
   }
 );
