@@ -11,7 +11,7 @@ import { createUserWithEmailAndPassword, signInWithEmailAndPassword } from 'fire
 import { useToast } from '@/hooks/use-toast';
 import { useRouter } from 'next/navigation';
 import { notifyNewUser } from '@/ai/flows/email-flow';
-import type { NewUserInput } from '@/ai/flows/email-flow';
+import type { NewUserInput } from '@/ai/flows/schemas';
 
 export default function AuthPage() {
   const [isLogin, setIsLogin] = useState(true);
