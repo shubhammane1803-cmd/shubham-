@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SHUB45KART - Best Deals</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #2e8b57;
+      color: white;
+      padding: 20px 10px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    header p {
+      margin-top: 5px;
+      font-size: 1rem;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 30px 10px;
+      gap: 20px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      width: 280px;
+      text-align: center;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.02);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .product-card h2 {
+      font-size: 1.2rem;
+      margin: 10px 0 5px;
+    }
+
+    .product-card p {
+      font-size: 0.95rem;
+      padding: 0 10px;
+    }
+
+    .buy-button {
+      display: block;
+      background-color: #2e8b57;
+      color: white;
+      padding: 12px;
+      margin: 15px 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .buy-button:hover {
+      background-color: #246c46;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      .product-card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SHUB45KART</h1>
+    <p>Handpicked Deals from Amazon & Flipkart</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Product 1 -->
+    <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/61mpMH5TzkL._SL1500_.jpg" alt="Wireless Earbuds" />
+      <h2>Wireless Earbuds</h2>
+      <p>Bluetooth earbuds with noise-cancelling & 24-hour battery.</p>
+      <a href="#" class="buy-button" target="_blank">Buy on Amazon</a>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/smartwatch/l/l/s/-original-imaggz5fhnsrnw8k.jpeg" alt="Smartwatch" />
+      <h2>Fitness Smartwatch</h2>
+      <p>Track your health and style with this modern fitness smartwatch.</p>
+      <a href="#" class="buy-button" target="_blank">Buy on Flipkart</a>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/71RdoeBdDkL._SL1500_.jpg" alt="Gaming Mouse" />
+      <h2>RGB Gaming Mouse</h2>
+      <p>High-precision gaming mouse with RGB lighting and 6 buttons.</p>
+      <a href="#" class="buy-button" target="_blank">Buy on Amazon</a>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2025 SHUB45KART. All rights reserved.
+  </footer>
+
+</body>
+</html> 
