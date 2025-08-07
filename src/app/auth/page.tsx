@@ -10,7 +10,8 @@ import { auth } from '@/lib/firebase/client';
 import { createUserWithEmailAndPassword, signInWithEmailAndPassword } from 'firebase/auth';
 import { useToast } from '@/hooks/use-toast';
 import { useRouter } from 'next/navigation';
-import { notifyNewUser, type NewUserInput } from '@/ai/flows/email-flow';
+import { notifyNewUser } from '@/ai/flows/email-flow';
+import type { NewUserInput } from '@/ai/flows/email-flow';
 
 export default function AuthPage() {
   const [isLogin, setIsLogin] = useState(true);

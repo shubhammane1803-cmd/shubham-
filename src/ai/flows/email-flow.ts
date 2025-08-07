@@ -9,7 +9,7 @@
 import {ai} from '@/ai/genkit';
 import {z} from 'zod';
 
-const NewUserInputSchema = z.object({
+export const NewUserInputSchema = z.object({
   name: z.string().describe('The name of the new user.'),
   email: z.string().describe('The email of the new user.'),
 });
@@ -37,7 +37,6 @@ const notifyNewUserFlow = ai.defineFlow(
   async (input) => {
     console.log(`New user notification for ${input.name} (${input.email}) needs to be sent.`);
     
-    // Placeholder for actual email sending logic.
     // In a real application, you would integrate an email service here.
     const llmResponse = await emailPrompt(input);
     const emailContent = llmResponse.output;
