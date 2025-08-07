@@ -9,7 +9,7 @@
 import {ai} from '@/ai/genkit';
 import {z} from 'zod';
 
-export const NewUserInputSchema = z.object({
+const NewUserInputSchema = z.object({
   name: z.string().describe('The name of the new user.'),
   email: z.string().describe('The email of the new user.'),
 });
@@ -28,7 +28,7 @@ Send a notification to shubhammane1803@gmail.com.
 });
 
 
-export const notifyNewUserFlow = ai.defineFlow(
+const notifyNewUserFlow = ai.defineFlow(
   {
     name: 'notifyNewUserFlow',
     inputSchema: NewUserInputSchema,
