@@ -5,13 +5,12 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Separator } from "@/components/ui/separator";
 import Link from 'next/link';
 import { auth } from '@/lib/firebase/client';
 import { createUserWithEmailAndPassword, signInWithEmailAndPassword } from 'firebase/auth';
 import { useToast } from '@/hooks/use-toast';
 import { useRouter } from 'next/navigation';
-import { notifyNewUser } from '@/ai/flows/email-flow';
+import { notifyNewUser, type NewUserInput } from '@/ai/flows/email-flow';
 
 export default function AuthPage() {
   const [isLogin, setIsLogin] = useState(true);
@@ -33,7 +32,7 @@ export default function AuthPage() {
             toast({ title: "Name is required", variant: "destructive" });
             return;
         }
-        const userCredential = await createUserWithEmailAndPassword(auth, email, password);
+        await createUserWithEmailAndPassword(auth, email, password);
         toast({ title: "Account created successfully!" });
         // Send notification email
         await notifyNewUser({ name, email });
